@@ -1,0 +1,5 @@
+node_modules/
+session/
+session-sub/
+database.json
+index.bak
